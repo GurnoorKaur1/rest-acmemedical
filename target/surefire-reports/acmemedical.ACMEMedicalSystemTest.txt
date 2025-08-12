@@ -1,0 +1,60 @@
+-------------------------------------------------------------------------------
+Test set: acmemedical.ACMEMedicalSystemTest
+-------------------------------------------------------------------------------
+Tests run: 16, Failures: 8, Errors: 0, Skipped: 0, Time elapsed: 3.624 s <<< FAILURE! - in acmemedical.ACMEMedicalSystemTest
+acmemedical.ACMEMedicalSystemTest.test01_all_physicians_with_adminrole  Time elapsed: 1.181 s  <<< FAILURE!
+java.lang.AssertionError: 
+
+Expected: a collection with size <1>
+     but: collection size was <2>
+	at acmemedical.ACMEMedicalSystemTest.test01_all_physicians_with_adminrole(ACMEMedicalSystemTest.java:99)
+
+acmemedical.ACMEMedicalSystemTest.test02_getAllPhysicians_asUser  Time elapsed: 0.052 s  <<< FAILURE!
+java.lang.AssertionError: 
+
+Expected: is <200>
+     but: was <403>
+	at acmemedical.ACMEMedicalSystemTest.test02_getAllPhysicians_asUser(ACMEMedicalSystemTest.java:126)
+
+acmemedical.ACMEMedicalSystemTest.test06_updatePhysician_asAdmin  Time elapsed: 0.043 s  <<< FAILURE!
+java.lang.AssertionError: 
+
+Expected: is <200>
+     but: was <405>
+	at acmemedical.ACMEMedicalSystemTest.test06_updatePhysician_asAdmin(ACMEMedicalSystemTest.java:206)
+
+acmemedical.ACMEMedicalSystemTest.test07_deletePhysician_asAdmin  Time elapsed: 0.219 s  <<< FAILURE!
+java.lang.AssertionError: 
+
+Expected: is <200>
+     but: was <204>
+	at acmemedical.ACMEMedicalSystemTest.test07_deletePhysician_asAdmin(ACMEMedicalSystemTest.java:237)
+
+acmemedical.ACMEMedicalSystemTest.test09_getAllPatients_asUser  Time elapsed: 0.048 s  <<< FAILURE!
+java.lang.AssertionError: 
+
+Expected: is <200>
+     but: was <403>
+	at acmemedical.ACMEMedicalSystemTest.test09_getAllPatients_asUser(ACMEMedicalSystemTest.java:264)
+
+acmemedical.ACMEMedicalSystemTest.test10_createPatient_asAdmin  Time elapsed: 0.672 s  <<< FAILURE!
+java.lang.AssertionError: 
+
+Expected: is <200>
+     but: was <500>
+	at acmemedical.ACMEMedicalSystemTest.test10_createPatient_asAdmin(ACMEMedicalSystemTest.java:284)
+
+acmemedical.ACMEMedicalSystemTest.test16_getAllPatients_asUser  Time elapsed: 0.033 s  <<< FAILURE!
+java.lang.AssertionError: 
+
+Expected: is <200>
+     but: was <403>
+	at acmemedical.ACMEMedicalSystemTest.test16_getAllPatients_asUser(ACMEMedicalSystemTest.java:353)
+
+acmemedical.ACMEMedicalSystemTest.test18_updatePatient_asAdmin  Time elapsed: 0.033 s  <<< FAILURE!
+java.lang.AssertionError: 
+
+Expected: is <200>
+     but: was <405>
+	at acmemedical.ACMEMedicalSystemTest.test18_updatePatient_asAdmin(ACMEMedicalSystemTest.java:378)
+
